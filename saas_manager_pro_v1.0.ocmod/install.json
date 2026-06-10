@@ -1,0 +1,8 @@
+{
+    "name": "SaaS Manager Pro",
+    "version": "1.0.0",
+    "author": "Pidetlo",
+    "link": "https://pidetlo.com",
+    "type": "module",
+    "description": "Panel SaaS multi-tenant para OpenCart 4"
+}

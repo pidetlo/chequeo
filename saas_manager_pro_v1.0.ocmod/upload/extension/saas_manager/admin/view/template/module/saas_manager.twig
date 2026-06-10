@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>SaaS Manager Pro</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}body{font-family:'Inter',sans-serif;background:#F8FAFC;color:#1E293B;font-size:14px;padding:28px}:root{--n:#F97316;--g3:#E2E8F0;--g5:#64748B;--w:#FFFFFF;--r:12px}.ph{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:12px}.pt{font-size:22px;font-weight:800;color:#0F172A}.ps{font-size:13px;color:var(--g5);margin-top:4px}.btn{display:inline-flex;align-items:center;gap:6px;padding:11px 20px;border-radius:9px;font-family:'Inter',sans-serif;font-size:14px;font-weight:600;cursor:pointer;border:none;transition:all .15s}.bp{background:var(--n);color:white}.bs{background:var(--w);color:var(--g5);border:1px solid var(--g3)}.card{background:var(--w);border:1px solid var(--g3);border-radius:var(--r);padding:24px;margin-bottom:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}.ct{font-size:16px;font-weight:700;color:#0F172A;margin-bottom:16px}.f{margin-bottom:16px}.f label{display:block;font-size:12px;font-weight:600;color:var(--g5);margin-bottom:6px}.f select{padding:10px 14px;border:1px solid var(--g3);border-radius:9px;font-size:13px;outline:none;font-family:'Inter',sans-serif}.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.fi{background:#F8FAFC;border-radius:10px;padding:16px;display:flex;align-items:flex-start;gap:10px}.ii{font-size:22px;flex-shrink:0}.in{font-size:13px;font-weight:600;color:#0F172A}.id{font-size:12px;color:var(--g5);margin-top:3px}@media(max-width:700px){.fg{grid-template-columns:1fr}}</style></head><body>
+<div class="ph"><div><div class="pt">🚀 SaaS Manager Pro</div><div class="ps">Panel multi-tenant para OpenCart 4.1 · v1.0.0 · Pidetlo 🇻🇪</div></div><div style="display:flex;gap:10px"><a href="{{ cancel }}" class="btn bs">← Volver</a><button form="sf" type="submit" class="btn bp">💾 Guardar</button></div></div>
+<form id="sf" method="post" action="{{ action }}">
+<div class="card"><div class="ct">⚙️ Configuración</div>
+<div class="f"><label>Estado del módulo</label><select name="module_saas_manager_status"><option value="1" {{ module_saas_manager_status ? 'selected' : '' }}>Activo</option><option value="0" {{ !module_saas_manager_status ? 'selected' : '' }}>Inactivo</option></select></div>
+<div style="display:flex;align-items:center;gap:6px;font-size:13px;color:#10B981;font-weight:600">✓ Extensión instalada y operativa</div></div>
+<div class="card"><div class="ct">✨ Funcionalidades incluidas</div><div class="fg">
+<div class="fi"><div class="ii">📊</div><div><div class="in">Dashboard</div><div class="id">Ventas, gráficos y alertas</div></div></div>
+<div class="fi"><div class="ii">📦</div><div><div class="in">Productos</div><div class="id">CRUD filtrado por store_id</div></div></div>
+<div class="fi"><div class="ii">🗂</div><div><div class="in">Categorías</div><div class="id">Árbol de categorías por tienda</div></div></div>
+<div class="fi"><div class="ii">🛒</div><div><div class="in">Pedidos</div><div class="id">Gestión y estados</div></div></div>
+<div class="fi"><div class="ii">👥</div><div><div class="in">Clientes</div><div class="id">Historial y exportación</div></div></div>
+<div class="fi"><div class="ii">📈</div><div><div class="in">Reportes</div><div class="id">Gráficos y exportación CSV</div></div></div>
+<div class="fi"><div class="ii">⚙️</div><div><div class="in">Configuración</div><div class="id">Perfil, SEO y redes</div></div></div>
+<div class="fi"><div class="ii">🎨</div><div><div class="in">Diseño</div><div class="id">Temas, colores y fuentes</div></div></div>
+<div class="fi"><div class="ii">🔒</div><div><div class="in">Seguridad</div><div class="id">Aislamiento por store_id</div></div></div>
+</div></div></form></body></html>
